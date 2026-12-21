@@ -1,0 +1,11 @@
+{
+  "title": "Malimg CNN Classifier: malware family recognition from byteplot images",
+  "description": "Code, notebook, trained models and web front end for Pattern Recognition Project Phase 2 (Group 10, University of Europe for Applied Sciences): a custom CNN and a ResNet-18 transfer-learning model that classify malware families from de-duplicated Malimg byteplot images, with confusion matrices, ROC curves, Grad-CAM and error analysis.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {"name": "Chilumula, Solomon", "affiliation": "University of Europe for Applied Sciences"},
+    {"name": "Honawad, Bhoomika Lingaraj", "affiliation": "University of Europe for Applied Sciences"}
+  ],
+  "keywords": ["malware classification", "byteplot", "CNN", "transfer learning", "Malimg", "Grad-CAM"]
+}

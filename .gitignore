@@ -1,0 +1,9 @@
+# data is downloaded by the notebook (see data/README.md)
+data/*
+!data/README.md
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.DS_Store
+run_nb.log
