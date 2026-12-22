@@ -1,0 +1,42 @@
+{
+ "dataset": "Malimg (de-duplicated)",
+ "images_original": 9339,
+ "images_used": 8018,
+ "classes": 24,
+ "split": {
+  "train": 5612,
+  "val": 1203,
+  "test": 1203
+ },
+ "best_model": "CNN-32",
+ "results": {
+  "CNN-32": {
+   "accuracy": 0.985,
+   "macro_f1": 0.9792,
+   "macro_auc": 0.9997,
+   "params": 306488,
+   "infer_ms_per_img": 0.0916
+  },
+  "CNN-64": {
+   "accuracy": 0.9377,
+   "macro_f1": 0.9247,
+   "macro_auc": 0.9985,
+   "params": 306488,
+   "infer_ms_per_img": 0.1663
+  },
+  "CNN-128": {
+   "accuracy": 0.9418,
+   "macro_f1": 0.8976,
+   "macro_auc": 0.9975,
+   "params": 306488,
+   "infer_ms_per_img": 0.4993
+  },
+  "ResNet18-TL": {
+   "accuracy": 0.9867,
+   "macro_f1": 0.972,
+   "macro_auc": 0.9995,
+   "params": 11188824,
+   "infer_ms_per_img": 1.4284
+  }
+ }
+}

@@ -158,9 +158,9 @@ d = DIST.sort_values("original", ascending=False)
 half = (len(d) + 1) // 2
 rows = []
 for i in range(half):
-    a = d.iloc[i]; row = [d.index[i], int(a.original), int(a.unique)]
+    a = d.iloc[i]; row = [d.index[i], int(a["original"]), int(a["unique"])]
     if i + half < len(d):
-        b = d.iloc[i + half]; row += [d.index[i + half], int(b.original), int(b.unique)]
+        b = d.iloc[i + half]; row += [d.index[i + half], int(b["original"]), int(b["unique"])]
     else: row += ["", "", ""]
     rows.append(row)
 T(["Family", "Images", "Unique", "Family", "Images", "Unique"], rows, widths=[3.4, 1.8, 1.8, 3.4, 1.8, 1.8],
