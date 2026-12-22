@@ -82,7 +82,7 @@ cd malimg-cnn-classifier
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\\Scripts\\activate
 pip install -r requirements.txt
 
-# 1) train and evaluate (downloads Malimg on first run, ~15 min on a laptop GPU/Apple M-series)
+# 1) train and evaluate (downloads Malimg on first run; ~15 min on a Kaggle GPU, longer on a laptop)
 jupyter notebook notebooks/Malimg_CNN_Classification.ipynb      # or: Run All on Kaggle (GPU)
 
 # 2) start the web front end (uses the weights in models/)
