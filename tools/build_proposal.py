@@ -15,7 +15,7 @@ from docx.shared import Cm, Pt, RGBColor
 
 ROOT = Path(__file__).resolve().parents[1]
 FIG, MET, DOCS = ROOT / "outputs" / "figures", ROOT / "outputs" / "metrics", ROOT / "docs"
-REPO = "https://github.com/SolomonLipson/malimg-cnn-classifier"
+REPO = "https://github.com/BhoomikaHonawad1/malimg-cnn-classifier"
 DOI = (DOCS / "zenodo_doi.txt").read_text().strip() if (DOCS / "zenodo_doi.txt").exists() else "to be added after the first GitHub release (Zenodo)"
 S = json.load(open(MET / "summary.json"))
 COMP = pd.read_csv(MET / "model_comparison.csv", index_col=0)

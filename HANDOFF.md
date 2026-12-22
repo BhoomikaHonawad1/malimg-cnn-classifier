@@ -4,7 +4,7 @@
 **Submission title:** `Phase 2 - Proposal and Code Implementation - Solomon Chilumula`
 
 ## Done
-- Public repo: https://github.com/SolomonLipson/malimg-cnn-classifier (MIT licence, CITATION.cff, .zenodo.json)
+- Public repo: https://github.com/BhoomikaHonawad1/malimg-cnn-classifier (MIT licence, CITATION.cff, .zenodo.json)
 - Notebook builder `tools/build_notebook.py` → `notebooks/Malimg_CNN_Classification.ipynb` (18 sections: loading,
   de-duplication, 70/15/15 split, resize + normalise, augmentation, custom CNN at 32/64/128 px, ResNet-18 transfer learning,
   curves, comparison table, classification reports, confusion matrix, ROC, Grad-CAM, error analysis, summary)

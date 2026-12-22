@@ -11,5 +11,5 @@ authors:
 version: 1.0.0
 date-released: 2026-12-22
 license: MIT
-repository-code: "https://github.com/SolomonLipson/malimg-cnn-classifier"
+repository-code: "https://github.com/BhoomikaHonawad1/malimg-cnn-classifier"
 keywords: [malware classification, byteplot, CNN, transfer learning, Malimg, Grad-CAM, pattern recognition]

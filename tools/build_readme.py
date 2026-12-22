@@ -77,7 +77,7 @@ The notebook downloads the data automatically, finds a Kaggle copy under `/kaggl
 ## How to run
 
 ```bash
-git clone https://github.com/SolomonLipson/malimg-cnn-classifier.git
+git clone https://github.com/BhoomikaHonawad1/malimg-cnn-classifier.git
 cd malimg-cnn-classifier
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\\Scripts\\activate
 pip install -r requirements.txt
