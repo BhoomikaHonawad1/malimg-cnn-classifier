@@ -33,6 +33,8 @@ def build_resnet18(n_classes):
 
 def grad_cam(model, layer, x, cls=None):
     """Grad-CAM heat-map (0..1) for the predicted (or given) class."""
+    for mod in model.modules():          # in-place ReLUs break backward hooks
+        if isinstance(mod, nn.ReLU): mod.inplace = False
     acts, grads = {}, {}
     h1 = layer.register_forward_hook(lambda m, i, o: acts.__setitem__("a", o))
     h2 = layer.register_full_backward_hook(lambda m, gi, go: grads.__setitem__("g", go[0]))

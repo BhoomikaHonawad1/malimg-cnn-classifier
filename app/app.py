@@ -79,7 +79,7 @@ tab_pred, tab_res, tab_about = st.tabs(["🔍 Classify a sample", "📊 Model re
 with tab_pred:
     left, right = st.columns([1, 1.3])
     with left:
-        model_name = st.selectbox("Model", list(MODELS.keys()), index=min(1, len(MODELS) - 1))
+        model_name = st.selectbox("Model", list(MODELS.keys()), index=len(MODELS) - 1)
         mode = st.radio("Input type", ["Byteplot image (PNG)", "Binary file (converted to byteplot)"], horizontal=True)
         up = st.file_uploader("Upload a file", type=["png", "jpg", "jpeg"] if mode.startswith("Byteplot") else None)
         st.info("Safety: binary files are only read as bytes and drawn as an image – they are never executed.")
@@ -97,7 +97,7 @@ with tab_pred:
         layer = model.features[-4] if kind == "cnn" else model.layer4[-1]
         cam, _ = grad_cam(model, layer, x)
         with left:
-            st.image(img, caption=f"Byteplot ({img.shape[1]}×{img.shape[0]} px)", clamp=True, use_container_width=True)
+            st.image(img, caption=f"Byteplot ({img.shape[1]}×{img.shape[0]} px)", clamp=True, width="stretch")
         with right:
             st.subheader(f"Prediction: **{classes[top[0]]}**")
             st.metric("Confidence", f"{100 * prob[top[0]]:.1f} %", help=f"inference time {ms:.1f} ms on CPU")
@@ -124,7 +124,7 @@ with tab_res:
     for i in range(0, len(figs), 2):
         cols = st.columns(2)
         for c, f in zip(cols, figs[i:i + 2]):
-            c.image(str(f), caption=f.stem.replace("_", " "), use_container_width=True)
+            c.image(str(f), caption=f.stem.replace("_", " "), width="stretch")
 
 with tab_about:
     st.markdown("""

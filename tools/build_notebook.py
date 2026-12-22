@@ -425,6 +425,8 @@ Bright regions are the byte regions (e.g. code or resource sections) that drove 
 """)
 code(r"""
 def grad_cam(model, layer, x, cls=None):
+    for mod in model.modules():          # in-place ReLUs break backward hooks
+        if isinstance(mod, nn.ReLU): mod.inplace = False
     acts, grads = {}, {}
     h1 = layer.register_forward_hook(lambda m, i, o: acts.__setitem__("a", o))
     h2 = layer.register_full_backward_hook(lambda m, gi, go: grads.__setitem__("g", go[0]))
