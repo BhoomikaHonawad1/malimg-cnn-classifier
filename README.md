@@ -1,6 +1,6 @@
 # Malware Family Classification from Byteplot Images with CNNs
 
-DOI: will be added after the first release is archived on Zenodo.
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25535117.svg)](https://doi.org/10.5281/zenodo.25535117)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue) ![PyTorch](https://img.shields.io/badge/PyTorch-2.x-ee4c2c) ![License: MIT](https://img.shields.io/badge/License-MIT-green)
 
 **Pattern Recognition – Project Phase 2 (Proposal and Code Implementation)**
@@ -87,7 +87,7 @@ with Nataraj's width rule and **never executed**. The app shows the predicted fa
 
 ## Citation
 
-If you use this code, please cite it via [`CITATION.cff`](CITATION.cff).
+If you use this code, please cite it via [`CITATION.cff`](CITATION.cff) or the Zenodo DOI https://doi.org/10.5281/zenodo.25535117.
 
 ## References
 
